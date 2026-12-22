@@ -15,7 +15,7 @@ export function isMockMode(): boolean {
 
   if (process.env.NODE_ENV === "production" && process.env.NEXT_PUBLIC_ALLOW_MOCK !== "true") {
     throw new Error(
-      "Faltan NEXT_PUBLIC_SUPABASE_URL y NEXT_PUBLIC_SUPABASE_ANON_KEY. Cargalas en las variables de entorno del deploy (Netlify) y volvé a desplegar."
+      "Faltan NEXT_PUBLIC_SUPABASE_URL y NEXT_PUBLIC_SUPABASE_ANON_KEY. Cargalas en las variables de entorno del deploy (Vercel o Netlify) y volvé a desplegar. Para una demo sin base de datos, NEXT_PUBLIC_ALLOW_MOCK=true (en este repo ya va en vercel.json)."
     );
   }
   return true;
