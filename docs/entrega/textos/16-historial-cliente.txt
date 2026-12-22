@@ -1,0 +1,66 @@
+Historial del cliente
+
+Poné el DNI del cliente y mirá su ficha completa: legajo, scoring, préstamos y pagos.
+
+Ejemplos:
+Méndez · 30111222
+Rossi · 27456789
+Peralta · 35222333
+Herrera · 29876543
+Fernández · 33444555
+CAROLINA MÉNDEZ
+834 · EXCELENTE
+DNI
+30111222
+Teléfono
+11 2345-6789
+Email
+carolina@ejemplo.com
+Domicilio
+Av. Siempreviva 742, Morón
+Situación laboral
+En relación de dependencia
+Ingreso mensual
+$ 780.000
+Historial de pagos (PDF)
+LEGAJO
+TODO EN ORDEN
+✓
+Documentación completa
+✓
+Referencias verificadas
+✓
+Análisis crediticio BCRA
+✓
+Antecedentes comerciales
+SCORING DEL CLIENTE
+Antecedentes comerciales
+234 / 400
+
+Score 710 · Bajo riesgo
+
+Historial de pagos propio
+400 / 400
+
+3 de 3 cuotas pagadas en término
+
+Central de deudores (BCRA)
+200 / 200
+
+Situación 1 en 3 entidades
+
+Monto sugerido para un próximo préstamo: $ 680.000
+
+PRÉSTAMOS
+
+N° 000001 · $ 300.000
+
+24/10/2026 · 1/3 cuotas pagas · saldo $ 354.980
+
+Al día
+
+N° 000009 · $ 100.000
+
+15/06/2026 · 2/2 cuotas pagas · saldo $ 0
+
+Cancelado

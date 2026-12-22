@@ -1,0 +1,9 @@
+Solicitudes
+
+Las solicitudes de evaluación que completan los clientes en el formulario público. Al aprobarlas nace el cliente en la cartera.
+
+SOLICITUDES RECIBIDAS · 2 PENDIENTES
+ABRIR EL FORMULARIO PÚBLICO
+FECHA	SOLICITANTE	DNI	MONTO	CUOTAS	ESTADO
+21/12/2026	Julián Benítez	34567890	$ 400.000	4	Pendiente de revisión
+22/12/2026	Camila Torres	37123456	$ 250.000	3	Pendiente de revisión

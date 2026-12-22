@@ -1,0 +1,78 @@
+Tipo de contrato
+Contrato de mutuo y pagaré
+Refinanciación
+Anulación
+Crear contrato
+1
+Datos del contrato
+2
+Contrato final
+COTIZACIÓN CON LAS TASAS DE CREDIMARKET
+Importe a prestar ($)
+Cantidad de cuotas (2 a 12)
+Perfil del cliente
+Estándar
+Preferencial
+Calcular con las tasas del perfil
+
+Completa solo la cuota, el total, las tasas, el punitorio y las fechas (mensual) con las mismas tasas del Cotizador de interés. Después podés ajustar cualquier dato a mano.
+
+DATOS DEL MUTUARIO (PERSONALES)
+Cliente de la cartera (opcional)
+Elegir para completar los datos…
+Méndez, Carolina · DNI 30.111.222
+Rossi, Martín · DNI 27.456.789
+Peralta, Sofía · DNI 35.222.333
+Herrera, Diego · DNI 29.876.543
+Fernández, Lucía · DNI 33.444.555
+Giménez, Pablo · DNI 31.555.666
+Domínguez, Valeria · DNI 36.777.888
+Acosta, Nicolás · DNI 38.999.000
+Nombre completo
+DNI
+Domicilio
+Email
+CBU del mutuario
+Alias del mutuario
+OBJETO DEL CONTRATO
+Importe a prestar ($)
+Suma total ($)
+FORMA DE DEVOLUCIÓN
+Suma total ($)
+Cantidad de cuotas
+Mensual
+Quincenal
+Semanal
+Importe por cuota ($)
+Fecha de inicio
+dd/mm/aaaa
+TASAS E INTERESES
+TNA – Tasa Nominal Anual (%)
+TEM – Tasa Efectiva Mensual (%)
+TEA – Tasa Efectiva Anual (%)
+CFTEA con IVA (%)
+Interés punitorio (% mensual sobre capital)
+Total de intereses compensatorios ($)
+IVA sobre intereses ($)
+
+Los intereses y el IVA (21%) se calculan solos con la diferencia entre la suma total y el importe a prestar.
+
+FIADOR / GARANTE (OPCIONAL)
+Nombre completo del fiador
+DNI del fiador
+
+Si no hay fiador, dejalo vacío: en el contrato queda la línea para completar a mano.
+
+NÚMERO Y FECHA DEL CONTRATO
+Número de contrato
+Fecha de contrato
+dd/mm/aaaa
+PAGARÉ
+Número de pagaré
+Importe ($)
+Vence el día
+dd/mm/aaaa
+Fecha de contrato
+Suma total ($)
+Atrás
+Siguiente

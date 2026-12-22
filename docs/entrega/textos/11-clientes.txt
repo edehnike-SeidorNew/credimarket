@@ -1,0 +1,77 @@
+Clientes
+Cartera de clientes
+Crear cliente
+Información del cliente
+
+Elegí un cliente de la lista para ver su información.
+
+Cartera de clientes
+
+Vista de ejemplo con datos de prueba: los clientes que cargues se guardan solo mientras la página esté abierta.
+
+8 clientes
+CLIENTE	DNI	ESTADO	PRÉSTAMOS
+
+CM
+
+Carolina Méndez
+
+carolina@ejemplo.com
+
+	30111222	Activo	1
+
+MR
+
+Martín Rossi
+
+martin.rossi@ejemplo.com
+
+	27456789	Activo	1
+
+SP
+
+Sofía Peralta
+
+sofia.peralta@ejemplo.com
+
+	35222333	Activo	1
+
+DH
+
+Diego Herrera
+
+diego.herrera@ejemplo.com
+
+	29876543	En mora	1
+
+LF
+
+Lucía Fernández
+
+lucia.fernandez@ejemplo.com
+
+	33444555	Activo	1
+
+PG
+
+Pablo Giménez
+
+pablo.gimenez@ejemplo.com
+
+	31555666	En mora	1
+
+VD
+
+Valeria Domínguez
+
+valeria.dominguez@ejemplo.com
+
+	36777888	Inactivo	0
+
+NA
+
+Nicolás Acosta
+
+nicolas.acosta@ejemplo.com
+
+	38999000	Inactivo	0

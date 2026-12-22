@@ -1,0 +1,48 @@
+Tablero y reportes
+
+Resumen de la cartera, la cobranza y la mora.
+
+CARTERA ACTIVA
+
+$ 2.104.525
+
+6 préstamos
+
+MORA
+
+18%
+
+2 préstamos · $ 386.724
+
+CLIENTES
+
+8
+
+en la cartera
+
+CANCELADOS
+
+4
+
+listos para captar de nuevo
+
+COBRADO POR MES
+$ 399.952
+Jul
+$ 79.605
+Ago
+Sept
+$ 443.725
+Oct
+$ 718.215
+Nov
+Dic
+PRÉSTAMOS EN MORA
+Herrera, Diego
+DNI 29876543 · 0/2 cuotas pagas
+12 días
+saldo $ 238.816
+Giménez, Pablo
+DNI 31555666 · 2/3 cuotas pagas
+4 días
+saldo $ 147.908

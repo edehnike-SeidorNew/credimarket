@@ -1,0 +1,106 @@
+Clientes
+Cartera de clientes
+Crear cliente
+Datos personales
+CM
+
+Carolina Méndez
+
+Activo
+DNI
+30111222
+Email
+carolina@ejemplo.com
+Teléfono
+11 2345-6789
+Dirección
+Av. Siempreviva 742, Morón
+Cód. postal
+—
+Referencias
+En relación de dependencia
+Contrato de mutuo y pagaré
+Prestado
+$ 300.000
+A devolver
+$ 532.470
+Cuotas
+3 (mensual)
+Importe por cuota
+$ 177.490
+Fecha del contrato
+24/10/2026
+Primera cuota
+24/11/2026
+Venc. del pagaré
+24/01/2027
+Cartera de clientes
+
+Vista de ejemplo con datos de prueba: los clientes que cargues se guardan solo mientras la página esté abierta.
+
+8 clientes
+CLIENTE	DNI	ESTADO	PRÉSTAMOS
+
+CM
+
+Carolina Méndez
+
+carolina@ejemplo.com
+
+	30111222	Activo	1
+
+MR
+
+Martín Rossi
+
+martin.rossi@ejemplo.com
+
+	27456789	Activo	1
+
+SP
+
+Sofía Peralta
+
+sofia.peralta@ejemplo.com
+
+	35222333	Activo	1
+
+DH
+
+Diego Herrera
+
+diego.herrera@ejemplo.com
+
+	29876543	En mora	1
+
+LF
+
+Lucía Fernández
+
+lucia.fernandez@ejemplo.com
+
+	33444555	Activo	1
+
+PG
+
+Pablo Giménez
+
+pablo.gimenez@ejemplo.com
+
+	31555666	En mora	1
+
+VD
+
+Valeria Domínguez
+
+valeria.dominguez@ejemplo.com
+
+	36777888	Inactivo	0
+
+NA
+
+Nicolás Acosta
+
+nicolas.acosta@ejemplo.com
+
+	38999000	Inactivo	0

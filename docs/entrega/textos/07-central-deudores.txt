@@ -1,0 +1,8 @@
+Central de deudores
+
+Consultá la situación crediticia de una persona o empresa en el sistema financiero, con los datos del Banco Central (BCRA).
+
+CUIT / CUIL / CDI
+Consultar
+
+Los datos se consultan en el momento y no se guardan en la plataforma.

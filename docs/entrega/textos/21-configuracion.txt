@@ -1,0 +1,111 @@
+Configuración
+
+Personalizá cómo se ve la plataforma: colores, logo, posición del menú y pantalla de ingreso. Los cambios se ven al instante.
+
+Modo demo: la configuración se guarda solo en este navegador. Con la base de datos conectada queda guardada para toda la empresa.
+
+COLORES
+
+El color elegido se aplica al menú lateral y a los títulos, botones y encabezados de toda la plataforma.
+
+Otro color
+Aplicar color
+Volver al original
+MENÚ LATERAL
+
+Dónde va el menú de secciones en pantallas grandes. En el celular siempre es el desplegable de arriba.
+
+✓ A la izquierda
+A la derecha
+Arriba
+LOGO
+
+Aparece en el menú y en la pantalla de ingreso. Mejor una imagen con fondo transparente (PNG). Los documentos (Word, PDF, Excel) siguen usando el logo original de la marca.
+
+Credimarket Financiero
+Credimarket Financiero
+Subir otro logo
+IMAGEN DE LA PANTALLA DE INGRESO
+
+Elegí una de las opciones o subí una propia (hasta tres). Se usa en los estilos con foto.
+
+✓ Préstamos
+Subir otra imagen
+ESTILO DE LA PANTALLA DE INGRESO
+
+Elegí cómo se arma la pantalla de ingreso. Las vistas usan la imagen, el logo y el color que tenés elegidos. Tocá una vista para verla en grande.
+
+Credimarket Financiero
+Gestioná tus legajos y contratos de forma simple
+
+Armá la documentación de tus clientes, generá contratos y pagarés y descargalos en Word, PDF o Excel.
+
+Iniciar sesión
+
+Ingresá con tu cuenta
+
+Iniciar sesión
+Ver en grande
+
+✓ Foto a la izquierda
+
+En uso
+Credimarket Financiero
+Gestioná tus legajos y contratos de forma simple
+
+Armá la documentación de tus clientes, generá contratos y pagarés y descargalos en Word, PDF o Excel.
+
+Iniciar sesión
+
+Ingresá con tu cuenta
+
+Iniciar sesión
+Ver en grande
+
+Foto a la derecha
+
+Usar
+Iniciar sesión
+
+Ingresá con tu cuenta
+
+Iniciar sesión
+Ver en grande
+
+Foto de fondo
+
+Usar
+Iniciar sesión
+
+Ingresá con tu cuenta
+
+Iniciar sesión
+Ver en grande
+
+Simple
+
+Usar
+
+Para ver el ingreso real, cerrá sesión o abrí la pantalla de ingreso en otra pestaña.
+
+ASISTENTE DE IA (CHAT)
+
+Elegí con qué IA responde el chat del panel lateral: Claude, ChatGPT, Gemini u otra compatible. Cargá la clave de la cuenta que quieras usar y podés cambiarla cuando quieras.
+
+Sin conexión: el chat responde en modo demo, con respuestas de ejemplo.
+Proveedor de IA
+Demo (sin conexión)
+Claude (Anthropic)
+ChatGPT (OpenAI)
+Gemini (Google)
+Otra IA (compatible con OpenAI)
+
+Respuestas de ejemplo para mostrar cómo se ve. No usa ninguna IA real.
+
+Guardar conexión
+Restaurar configuración original
+Datos de ejemplo de la demo
+
+Lo que se cargue durante la demo (solicitudes, clientes, contratos, préstamos y pagos) se guarda en este navegador para poder seguir el recorrido completo. Volvé a empezar cuando quieras.
+
+Restablecer los datos de ejemplo

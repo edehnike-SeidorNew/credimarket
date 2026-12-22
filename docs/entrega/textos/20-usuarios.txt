@@ -1,0 +1,128 @@
+Usuarios y permisos
+
+Quién tiene acceso a la plataforma y qué puede hacer. Solo el superadministrador ve esta pantalla.
+
+Modo demo: estos usuarios son de ejemplo. Podés probar cambiar roles, desactivar cuentas e invitar; los cambios no se guardan.
+
+EMPRESA Y USUARIO PRINCIPAL
+S
+
+Superadministrador
+
+demo@demo.com
+
+Miembro desde 12/01/2026 · Sos vos
+
+EMPRESA
+
+Credimarket Financiero
+
+Superadministrador
+
+Usuario principal. Hace todo y es el único que ve a los demás usuarios, invita, cambia roles y activa o desactiva cuentas.
+
+INVITAR USUARIO
+Email
+Rol
+Operador
+Invitar
+
+Solo se pueden invitar emails de dominios autorizados. La plataforma no envía un mail propio: la persona se registra con ese mismo email, confirma su correo y entra con el rol elegido.
+
+OTROS USUARIOS
+5 usuarios
+M
+
+Martina Rojas
+
+martina.rojas@ejemplo.com
+
+Administrador
+Activo
+Desde 03/02/2026
+
+Trabaja con legajos, contratos y Central de deudores, y puede borrar documentos. No gestiona usuarios.
+
+Administrador
+Desactivar
+T
+
+Tomás Aguirre
+
+tomas.aguirre@ejemplo.com
+
+Operador
+Activo
+Desde 18/03/2026
+
+Crea y consulta legajos, contratos y Central de deudores. No borra documentos ni gestiona usuarios.
+
+Operador
+Desactivar
+J
+
+Julieta Benítez
+
+julieta.benitez@ejemplo.com
+
+Operador
+Activo
+Desde 07/05/2026
+
+Crea y consulta legajos, contratos y Central de deudores. No borra documentos ni gestiona usuarios.
+
+Operador
+Desactivar
+H
+
+Hernán Costa
+
+hernan.costa@ejemplo.com
+
+Solo lectura
+Activo
+Desde 22/07/2026
+
+Solo consulta. No genera ni descarga documentos nuevos ni gestiona usuarios.
+
+Solo lectura
+Desactivar
+P
+
+Paula Vera
+
+paula.vera@ejemplo.com
+
+Operador
+Desactivado
+Desde 09/04/2026
+
+Crea y consulta legajos, contratos y Central de deudores. No borra documentos ni gestiona usuarios.
+
+Operador
+Activar
+INVITACIONES PENDIENTES
+2
+
+nuevo.operador@ejemplo.com
+
+Operador
+Invitado el 15/12/2026 · todavía no se registró
+
+Eliminar
+
+auditoria@ejemplo.com
+
+Solo lectura
+Invitado el 18/12/2026 · todavía no se registró
+
+Eliminar
+Qué puede hacer cada tipo de usuario
+Superadministrador
+Usuario principal. Hace todo y es el único que ve a los demás usuarios, invita, cambia roles y activa o desactiva cuentas.
+Administrador
+Trabaja con legajos, contratos y Central de deudores, y puede borrar documentos. No gestiona usuarios.
+Operador
+Crea y consulta legajos, contratos y Central de deudores. No borra documentos ni gestiona usuarios.
+Solo lectura
+Solo consulta. No genera ni descarga documentos nuevos ni gestiona usuarios.

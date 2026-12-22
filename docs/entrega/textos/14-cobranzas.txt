@@ -1,0 +1,100 @@
+Cobranzas y vencimientos
+
+Hoy es 22/12/2026. Todo lo que hay que cobrar, con el aviso previo al cliente.
+
+PARA COBRAR HOY
+
+$ 364.316
+
+3 cuotas (vencidas y de hoy)
+
+EN MORA
+
+2
+
+clientes con cuota vencida
+
+AVISAR (PRÓX. 3 DÍAS)
+
+3
+
+cuotas por vencer
+
+COBRADO ESTE MES
+
+$ 0
+
+según recibos emitidos
+
+Agenda diaria
+Cronograma de vencimientos
+Recibos emitidos
+Vencidas 2
+
+$ 267.316
+
+Herrera, Diego
+$ 119.408
+
+DNI 29876543 · Préstamo N° 000004
+Cuota 1/2 · vence 10/12/2026
+
+12 días de atraso
+Recordar
+Cobrar
+Giménez, Pablo
+$ 147.908
+
+DNI 31555666 · Préstamo N° 000006
+Cuota 3/3 · vence 18/12/2026
+
+4 días de atraso
+Recordar
+Cobrar
+Vencen hoy 1
+
+$ 97.000
+
+Rossi, Martín
+$ 97.000
+
+DNI 27456789 · Préstamo N° 000002
+Cuota 2/4 · vence 22/12/2026
+
+Vence hoy
+Recordar
+Cobrar
+Avisos previos 3
+
+$ 667.308
+
+Avisar
+2 días antes
+3 días antes
+Peralta, Sofía
+$ 295.817
+
+DNI 35222333 · Préstamo N° 000003
+Cuota 3/3 · vence 23/12/2026
+
+En 1 día
+Avisar
+Cobrar
+Méndez, Carolina
+$ 177.490
+
+DNI 30111222 · Préstamo N° 000001
+Cuota 2/3 · vence 24/12/2026
+
+En 2 días
+Avisar
+Cobrar
+Fernández, Lucía
+$ 194.001
+
+DNI 33444555 · Préstamo N° 000005
+Cuota 1/4 · vence 25/12/2026
+
+En 3 días
+Avisar
+Cobrar

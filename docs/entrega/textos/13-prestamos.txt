@@ -1,0 +1,16 @@
+Préstamos y cuotas
+
+Alta, edición, refinanciación y seguimiento de cada préstamo.
+
+Activos
+En mora
+Todos
++ Alta de préstamo
+6 PRÉSTAMOS
+N°	CLIENTE	DNI	CAPITAL	CUOTA	AVANCE	PRÓX. VENC.	ESTADO	
+000006	Giménez, Pablo	31555666	$ 250.000	$ 147.908	2/3	18/12/2026	En mora · 4 días	Ver
+000005	Fernández, Lucía	33444555	$ 400.000	$ 194.001	0/4	25/12/2026	Al día	Ver
+000004	Herrera, Diego	29876543	$ 150.000	$ 119.408	0/2	10/12/2026	En mora · 12 días	Ver
+000003	Peralta, Sofía	35222333	$ 500.000	$ 295.817	2/3	23/12/2026	Al día	Ver
+000002	Rossi, Martín	27456789	$ 200.000	$ 97.000	1/4	22/12/2026	Al día	Ver
+000001	Méndez, Carolina	30111222	$ 300.000	$ 177.490	1/3	24/12/2026	Al día	Ver

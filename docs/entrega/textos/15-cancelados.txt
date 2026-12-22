@@ -1,0 +1,10 @@
+Historial de cancelados
+
+Préstamos terminados de pagar o refinanciados. Si el cliente tiene buen scoring, podés captarlo de nuevo con un préstamo nuevo.
+
+4 PRÉSTAMOS
+N°	CLIENTE	DNI	CAPITAL	CANCELADO	CÓMO PAGÓ	SCORING	
+000009	Méndez, Carolina	30111222	$ 100.000	15/08/2026	En término	834 · Excelente	Captar nuevamente
+000008	Peralta, Sofía	35222333	$ 200.000	26/07/2026	En término	877 · Excelente	Captar nuevamente
+000007	Giménez, Pablo	31555666	$ 120.000	26/07/2026	En término	691 · Bueno	Captar nuevamente
+000010	Fernández, Lucía	33444555	$ 180.000	06/07/2026	En término	723 · Bueno	Captar nuevamente

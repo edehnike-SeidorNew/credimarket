@@ -1,0 +1,12 @@
+Scoring y análisis crediticio
+
+Análisis de riesgo de un DNI: antecedentes comerciales, situación en el BCRA y scoring propio. Datos de demostración.
+
+Analizar cliente
+Ejemplos:
+30111222
+27456789
+35222333
+29876543
+
+Ingresá un DNI y analizalo. Se muestran los antecedentes comerciales, la situación en el BCRA y el scoring propio.

@@ -1,0 +1,3 @@
+Cotizador de interés
+
+Cotizá con las tasas por perfil y plazo y armá la propuesta para el cliente. Con la opción elegida pasás directo a Contratos.

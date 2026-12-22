@@ -1,0 +1,51 @@
+Legajos
+Crear legajo
+Cargar legajo
+Crear legajo
+1
+Datos de la persona
+2
+Documentación
+3
+Revisión y descarga
+DATOS GENERALES
+Nombre y Apellido
+N.º de Préstamo
+DNI
+Fecha de Apertura del Legajo
+dd/mm/aaaa
+DATOS PERSONALES
+Nombre
+Apellido
+Teléfono
+Email
+Dirección
+Código postal
+Referencia 1
+Referencia 2
+Referencia laboral (solo monotributistas)
+MONTO DE PRÉSTAMO
+Monto de Préstamo ($)
+SERVICIOS
+SERVICIO	TITULAR	FECHA	OBSERVACIONES
+Luz		
+dd/mm/aaaa
+	
+Gas		
+dd/mm/aaaa
+	
+Agua		
+dd/mm/aaaa
+	
+Internet		
+dd/mm/aaaa
+	
+Telefonía		
+dd/mm/aaaa
+	
+Otro		
+dd/mm/aaaa
+	
+OBSERVACIONES GENERALES
+Atrás
+Siguiente

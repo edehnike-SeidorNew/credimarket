@@ -1,0 +1,42 @@
+Mensajes
+Mensaje al cliente
+Mensaje personalizado
+Mensaje al cliente
+DATOS DE LA PROPUESTA
+Monto aprobado ($)
+Perfil del cliente
+Estándar
+Preferencial
+Comisión de otorgamiento (% del monto)
+Aplicar IVA a la comisión (se descuenta del monto al acreditar)
+Cuotas que se ofrecen
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+El cliente recibe $ 500.000,00.
+
+MENSAJE PARA WHATSAPP
+✅ RESULTADO DE TU SOLICITUD: PREAPROBADO
+💰 Monto preaprobado: $500.000
+🏦 Recibís en tu cuenta: $500.000
+📋 Planes disponibles (cuota fija):
+• 2 cuotas de $398.026
+• 3 cuotas de $295.817
+• 4 cuotas de $242.501
+• 5 cuotas de $208.247
+• 6 cuotas de $182.857
+📌 Próximos pasos:
+1️⃣ Respondé con la cantidad de cuotas que elegís.
+2️⃣ Te enviamos los requisitos para completar la validación.
+3️⃣ Una vez aprobada la documentación, firmás el contrato y coordinamos la acreditación.
+Copiar mensaje
+Abrir en WhatsApp

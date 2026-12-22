@@ -1,0 +1,46 @@
+Historial de documentos
+
+Todo lo que se generó: contratos, pagarés, recibos y refinanciaciones.
+
+Todos los tipos
+Pagaré sin protesto
+Contrato de mutuo
+Recibo de pago
+36 DOCUMENTOS
+FECHA	TIPO	CLIENTE	DNI	DETALLE
+25/11/2026	Pagaré sin protesto	Fernández, Lucía	33444555	Préstamo N° 000005
+25/11/2026	Contrato de mutuo	Fernández, Lucía	33444555	Préstamo N° 000005 · $ 400.000
+24/11/2026	Recibo de pago	Giménez, Pablo	31555666	R-00006 · cuota 2
+24/11/2026	Recibo de pago	Méndez, Carolina	30111222	R-00001 · cuota 1
+23/11/2026	Recibo de pago	Peralta, Sofía	35222333	R-00004 · cuota 2
+22/11/2026	Recibo de pago	Rossi, Martín	27456789	R-00002 · cuota 1
+10/11/2026	Pagaré sin protesto	Herrera, Diego	29876543	Préstamo N° 000004
+10/11/2026	Contrato de mutuo	Herrera, Diego	29876543	Préstamo N° 000004 · $ 150.000
+24/10/2026	Pagaré sin protesto	Méndez, Carolina	30111222	Préstamo N° 000001
+24/10/2026	Contrato de mutuo	Méndez, Carolina	30111222	Préstamo N° 000001 · $ 300.000
+23/10/2026	Recibo de pago	Peralta, Sofía	35222333	R-00003 · cuota 1
+22/10/2026	Pagaré sin protesto	Rossi, Martín	27456789	Préstamo N° 000002
+22/10/2026	Contrato de mutuo	Rossi, Martín	27456789	Préstamo N° 000002 · $ 200.000
+18/10/2026	Recibo de pago	Giménez, Pablo	31555666	R-00005 · cuota 1
+23/09/2026	Pagaré sin protesto	Peralta, Sofía	35222333	Préstamo N° 000003
+23/09/2026	Contrato de mutuo	Peralta, Sofía	35222333	Préstamo N° 000003 · $ 500.000
+18/09/2026	Pagaré sin protesto	Giménez, Pablo	31555666	Préstamo N° 000006
+18/09/2026	Contrato de mutuo	Giménez, Pablo	31555666	Préstamo N° 000006 · $ 250.000
+15/08/2026	Recibo de pago	Méndez, Carolina	30111222	R-00013 · cuota 2
+26/07/2026	Recibo de pago	Peralta, Sofía	35222333	R-00011 · cuota 3
+26/07/2026	Recibo de pago	Giménez, Pablo	31555666	R-00008 · cuota 2
+15/07/2026	Recibo de pago	Méndez, Carolina	30111222	R-00012 · cuota 1
+06/07/2026	Recibo de pago	Fernández, Lucía	33444555	R-00016 · cuota 3
+26/06/2026	Recibo de pago	Peralta, Sofía	35222333	R-00010 · cuota 2
+26/06/2026	Recibo de pago	Giménez, Pablo	31555666	R-00007 · cuota 1
+15/06/2026	Pagaré sin protesto	Méndez, Carolina	30111222	Préstamo N° 000009
+15/06/2026	Contrato de mutuo	Méndez, Carolina	30111222	Préstamo N° 000009 · $ 100.000
+06/06/2026	Recibo de pago	Fernández, Lucía	33444555	R-00015 · cuota 2
+26/05/2026	Recibo de pago	Peralta, Sofía	35222333	R-00009 · cuota 1
+26/05/2026	Pagaré sin protesto	Giménez, Pablo	31555666	Préstamo N° 000007
+26/05/2026	Contrato de mutuo	Giménez, Pablo	31555666	Préstamo N° 000007 · $ 120.000
+06/05/2026	Recibo de pago	Fernández, Lucía	33444555	R-00014 · cuota 1
+26/04/2026	Pagaré sin protesto	Peralta, Sofía	35222333	Préstamo N° 000008
+26/04/2026	Contrato de mutuo	Peralta, Sofía	35222333	Préstamo N° 000008 · $ 200.000
+06/04/2026	Pagaré sin protesto	Fernández, Lucía	33444555	Préstamo N° 000010
+06/04/2026	Contrato de mutuo	Fernández, Lucía	33444555	Préstamo N° 000010 · $ 180.000
